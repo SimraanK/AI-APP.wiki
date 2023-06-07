@@ -1,3 +1,3 @@
-![Screenshot (326)](https://github.com/SimraanK/AI-APP/assets/99394288/1052f935-3c26-47dc-a8b2-9e46e2be7732)
-![Screenshot (324)](https://github.com/SimraanK/AI-APP/assets/99394288/8d29185b-c6b9-49a3-884a-9abf52d66c95)
-![Screenshot (325)](https://github.com/SimraanK/AI-APP/assets/99394288/e6c0cdb6-1084-4395-9266-dbfa60609657)
+
+![Screenshot (324)](https://github.com/SimraanK/AI-APP/assets/99394288/b67abf20-349e-48ad-82d8-f3001e32b22b)
+![Screenshot (325)](https://github.com/SimraanK/AI-APP/assets/99394288/3f485340-1589-4a57-b127-65220ba3cdc7)
